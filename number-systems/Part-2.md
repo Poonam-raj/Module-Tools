@@ -7,16 +7,17 @@ The goal of these exercises is for you to gain an intuition for binary numbers. 
 The answers to these questions will require a bit of explanation, not just a simple answer.
 
 Q16: How can you test if a binary number is a power of two (e.g. 1, 2, 4, 8, 16, ...)?
-Answer: 
+Answer: log to the base of 2 (no remainder expected)
 
 Q17: If reading the byte 0x21 as an ASCII character, what character would it mean?
-Answer: 
+Answer: !
 
 Q18: If reading the byte 0x21 as a greyscale colour, as described in "Approaches for Representing Colors and Images", what colour would it mean?
-Answer: 
+Answer:
 
 Q19: If reading the bytes 0xAA00FF as an RGB colour, as described in "Approaches for Representing Colors and Images", what colour would it mean?
-Answer: 
+Answer:
 
 Q20: If reading the bytes 0xAA00FF as a sequence of three one-byte decimal numbers, what decimal numbers would they be?
-Answer: 
+Answer:1010 1010 0000 0000 1111 1111
+170 0 255
