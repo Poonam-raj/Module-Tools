@@ -6,4 +6,5 @@ set -euo pipefail
 
 
 ls ./sample-files | grep -c ^[A-Z][^A-Z]*$
+
 # Your output should be the number 7.
