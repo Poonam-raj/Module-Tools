@@ -8,6 +8,8 @@ set -euo pipefail
 jq  '.[] | .scores' scores.json | jq '.[0]' | jq -s add
 
 # Your output should be exactly the number 54.
+
+
 # jq  '.[] | .scores' scores.json -> grab the scores data structures from the file
 # jq '.[0]' -> grab the first element from each data struc
 # jq -s add -> "-s" combine the elements into one single array, and add
